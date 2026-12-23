@@ -1,0 +1,5 @@
+{"type":"DOCHEAD"}||{"docType":"PCB","uuid":"be038fff0b42ee52","client":"0123456789abcdef","updateTime":1766000000000,"version":"1"}|
+{"type":"META","id":"META"}||{"board":"3344556677889900","parent":"3344556677889900","title":"Demo PCB","source":"","zIndex":null}|
+{"type":"CANVAS","id":"CANVAS"}||{"originX":0,"originY":0,"unit":"mm","gridXSize":1,"gridYSize":1,"snapXSize":0.5,"snapYSize":0.5,"gridType":"LINE","multiGridType":"DOT","highlightValue":50,"layerBrightness":{}}|
+{"type":"NET","id":"[\"NET\",\"VCC\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
+{"type":"NET","id":"[\"NET\",\"GND\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|

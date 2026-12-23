@@ -1,0 +1,19 @@
+# 凭据与本地环境（严禁提交）
+.env
+.env.*
+*.key
+*.pem
+config.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+
+# 临时产物
+*.log
+tmp/

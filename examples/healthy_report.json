@@ -1,0 +1,209 @@
+{
+  "tool": "eprj3-doctor",
+  "version": "0.1.0",
+  "target": "C:\\Users\\Hxx2006\\WorkBuddy\\2026-12-23-17-31-15\\jlc-eda-ai-contest\\examples\\healthy_project",
+  "checkedAt": "2026-12-23T17:47:17+08:00",
+  "env": {
+    "connected": true,
+    "bridgeVersion": "4.1.128.eafc08c8",
+    "versionMatch": true,
+    "mode": "HALF_OFFLINE",
+    "sessions": 2
+  },
+  "files": [
+    {
+      "file": "C:\\Users\\Hxx2006\\WorkBuddy\\2026-12-23-17-31-15\\jlc-eda-ai-contest\\examples\\healthy_project\\board_doc.ecfg",
+      "ok": true,
+      "records": 2,
+      "docs": [
+        {
+          "index": 0,
+          "uuid": "3344556677889900",
+          "docType": "BOARD",
+          "records": 2,
+          "atoms": 1,
+          "deleted": false,
+          "startLine": 1
+        }
+      ],
+      "summary": {
+        "error": 0,
+        "warning": 0,
+        "info": 0,
+        "byCode": {}
+      }
+    },
+    {
+      "file": "C:\\Users\\Hxx2006\\WorkBuddy\\2026-12-23-17-31-15\\jlc-eda-ai-contest\\examples\\healthy_project\\pcb_main.epcb2",
+      "ok": true,
+      "records": 5,
+      "docs": [
+        {
+          "index": 0,
+          "uuid": "be038fff0b42ee52",
+          "docType": "PCB",
+          "records": 5,
+          "atoms": 4,
+          "deleted": false,
+          "startLine": 1
+        }
+      ],
+      "summary": {
+        "error": 0,
+        "warning": 0,
+        "info": 2,
+        "byCode": {
+          "REF_UNVERIFIABLE": 2
+        }
+      }
+    },
+    {
+      "file": "C:\\Users\\Hxx2006\\WorkBuddy\\2026-12-23-17-31-15\\jlc-eda-ai-contest\\examples\\healthy_project\\sch_container.esch2",
+      "ok": true,
+      "records": 2,
+      "docs": [
+        {
+          "index": 0,
+          "uuid": "1122334455667788",
+          "docType": "SCH",
+          "records": 2,
+          "atoms": 1,
+          "deleted": false,
+          "startLine": 1
+        }
+      ],
+      "summary": {
+        "error": 0,
+        "warning": 0,
+        "info": 1,
+        "byCode": {
+          "REF_UNVERIFIABLE": 1
+        }
+      }
+    },
+    {
+      "file": "C:\\Users\\Hxx2006\\WorkBuddy\\2026-12-23-17-31-15\\jlc-eda-ai-contest\\examples\\healthy_project\\sch_main.esch2",
+      "ok": true,
+      "records": 15,
+      "docs": [
+        {
+          "index": 0,
+          "uuid": "ae038fff0b42ee51",
+          "docType": "SCH_PAGE",
+          "records": 15,
+          "atoms": 14,
+          "deleted": false,
+          "startLine": 1
+        }
+      ],
+      "summary": {
+        "error": 0,
+        "warning": 0,
+        "info": 4,
+        "byCode": {
+          "REF_UNVERIFIABLE": 4
+        }
+      }
+    }
+  ],
+  "formatSummary": {
+    "error": 0,
+    "warning": 0,
+    "info": 7
+  },
+  "docStats": {
+    "docs": 4,
+    "schPages": 1,
+    "pcbs": 1,
+    "components": 3,
+    "attrs": 9,
+    "nets": [
+      "GND",
+      "VCC"
+    ],
+    "schNets": [
+      "GND",
+      "VCC"
+    ],
+    "pcbNets": [
+      "GND",
+      "VCC"
+    ]
+  },
+  "drc": {
+    "status": "skipped",
+    "reason": "未提供 --session；需要已打开目标工程的编辑器会话才能执行真实 DRC"
+  },
+  "score": 93,
+  "counts": {
+    "error": 0,
+    "warning": 0,
+    "info": 7
+  },
+  "issues": [
+    {
+      "severity": "info",
+      "code": "REF_UNVERIFIABLE",
+      "message": "META.board=\"3344556677889900\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+      "source": "format",
+      "file": "C:\\Users\\Hxx2006\\WorkBuddy\\2026-12-23-17-31-15\\jlc-eda-ai-contest\\examples\\healthy_project\\pcb_main.epcb2",
+      "line": 2,
+      "hint": ""
+    },
+    {
+      "severity": "info",
+      "code": "REF_UNVERIFIABLE",
+      "message": "META.parent=\"3344556677889900\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+      "source": "format",
+      "file": "C:\\Users\\Hxx2006\\WorkBuddy\\2026-12-23-17-31-15\\jlc-eda-ai-contest\\examples\\healthy_project\\pcb_main.epcb2",
+      "line": 2,
+      "hint": ""
+    },
+    {
+      "severity": "info",
+      "code": "REF_UNVERIFIABLE",
+      "message": "META.board=\"3344556677889900\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+      "source": "format",
+      "file": "C:\\Users\\Hxx2006\\WorkBuddy\\2026-12-23-17-31-15\\jlc-eda-ai-contest\\examples\\healthy_project\\sch_container.esch2",
+      "line": 2,
+      "hint": ""
+    },
+    {
+      "severity": "info",
+      "code": "REF_UNVERIFIABLE",
+      "message": "META.schematic=\"1122334455667788\" 指向工程内另一份文档；本文件不含该文档，无法校验",
+      "source": "format",
+      "file": "C:\\Users\\Hxx2006\\WorkBuddy\\2026-12-23-17-31-15\\jlc-eda-ai-contest\\examples\\healthy_project\\sch_main.esch2",
+      "line": 2,
+      "hint": ""
+    },
+    {
+      "severity": "info",
+      "code": "REF_UNVERIFIABLE",
+      "message": "COMPONENT.partId=\"ie1\" 指向的 PART 行在关联的 SYMBOL 文档里；本文件不含该文档，无法校验",
+      "source": "format",
+      "file": "C:\\Users\\Hxx2006\\WorkBuddy\\2026-12-23-17-31-15\\jlc-eda-ai-contest\\examples\\healthy_project\\sch_main.esch2",
+      "line": 4,
+      "hint": ""
+    },
+    {
+      "severity": "info",
+      "code": "REF_UNVERIFIABLE",
+      "message": "COMPONENT.partId=\"ie1\" 指向的 PART 行在关联的 SYMBOL 文档里；本文件不含该文档，无法校验",
+      "source": "format",
+      "file": "C:\\Users\\Hxx2006\\WorkBuddy\\2026-12-23-17-31-15\\jlc-eda-ai-contest\\examples\\healthy_project\\sch_main.esch2",
+      "line": 8,
+      "hint": ""
+    },
+    {
+      "severity": "info",
+      "code": "REF_UNVERIFIABLE",
+      "message": "COMPONENT.partId=\"ie1\" 指向的 PART 行在关联的 SYMBOL 文档里；本文件不含该文档，无法校验",
+      "source": "format",
+      "file": "C:\\Users\\Hxx2006\\WorkBuddy\\2026-12-23-17-31-15\\jlc-eda-ai-contest\\examples\\healthy_project\\sch_main.esch2",
+      "line": 12,
+      "hint": ""
+    }
+  ],
+  "ok": true
+}

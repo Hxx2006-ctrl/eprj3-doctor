@@ -1,0 +1,9 @@
+{
+  "name": "healthy_project",
+  "documents": [
+    "sch_container.esch2",
+    "board_doc.ecfg",
+    "sch_main.esch2",
+    "pcb_main.epcb2"
+  ]
+}
