@@ -1,7 +1,7 @@
 # eprj3-doctor · 嘉立创EDA 工程体检助手
 
 > 参赛项目：嘉立创EDA「AI驱动硬件开发工具生态热身赛」· **工具生态赛道**
-> 状态：核心功能已实现并通过 19 项自动化测试（2026-12-23）
+> 状态：核心功能已实现并通过 19 项自动化测试；已开源至 https://github.com/Hxx2006-ctrl/eprj3-doctor
 > 报名与提交窗口：2026-12-03 — 2027-02-12
 
 ## 解决什么问题
@@ -44,6 +44,9 @@ python scripts/eprj3_doctor.py <工程目录> --session <sessionId>
 
 # 5. 运行全部 19 项测试
 python -m unittest discover -s tests -v
+
+# 6. 一键演示流程（健康通过 → 故障拦截 → 测试全绿）
+python scripts/demo_run.py
 ```
 
 ## 目录结构
@@ -52,10 +55,12 @@ python -m unittest discover -s tests -v
 ├── README.md                     # 中文项目说明
 ├── docs/
 │   ├── ACCEPTANCE.md             # 目标验收表
+│   ├── DEMO.md                   # 演示视频脚本与录屏说明
 │   └── CLI_ENV.md                # 本机 CLI 环境实测与避坑记录
 ├── scripts/
 │   ├── cli_probe.py              # CLI 调用封装（双层 ok 校验）
 │   ├── eprj3_doctor.py           # 体检助手核心实现
+│   ├── demo_run.py               # 一键演示流程（真实复现）
 │   └── make_fixtures.py          # 示例工程生成器
 ├── tests/                        # 6 个测试文件 / 19 个可运行测试案例
 ├── examples/                     # 健康、故障示例工程与体检报告样例
@@ -85,8 +90,9 @@ python -m unittest discover -s tests -v
 
 ## 复现与验收
 
-详见 [`docs/ACCEPTANCE.md`](docs/ACCEPTANCE.md)。
+- 验收表：[`docs/ACCEPTANCE.md`](docs/ACCEPTANCE.md)
+- 演示脚本与录屏说明：[`docs/DEMO.md`](docs/DEMO.md)
 
 ## 许可
 
-MIT（待在 GitHub 仓库中补充 LICENSE 文件）。
+MIT，详见 [`LICENSE`](LICENSE)。

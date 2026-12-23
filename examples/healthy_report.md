@@ -1,7 +1,7 @@
 # eprj3-doctor 工程体检报告
 
 - 目标：`C:\Users\Hxx2006\WorkBuddy\2026-12-23-17-31-15\jlc-eda-ai-contest\examples\healthy_project`
-- 检查时间：2026-12-23T17:47:17+08:00
+- 检查时间：2026-12-23T18:09:46+08:00
 - 健康分：**93 / 100**（error 0 · warning 0 · info 7）
 
 ## 环境
